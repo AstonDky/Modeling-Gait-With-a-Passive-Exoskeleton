@@ -1,4 +1,24 @@
-# Modeling Gait With a Passive Exoskeleton
+<h1 align="center">Modeling Gait With a Passive Exoskeleton</h1>
+
+<p align="center">
+  <a href="#license"><img src="https://img.shields.io/badge/License-not_specified-lightgrey" alt="License: not specified"></a>
+  <a href="requirements.txt"><img src="https://img.shields.io/badge/Python-3.12-3776AB" alt="Python 3.12"></a>
+</p>
+
+<p align="center">
+  <a href="https://astondky.github.io/media/projects/passive-exoskeleton/gait-overview.mp4">
+    <img src="docs/media/gait-overview.webp" alt="Animated comparison of baseline and exoskeleton model responses, alongside the experiment photograph and walking measurements" width="800">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://astondky.github.io/media/projects/passive-exoskeleton/gait-overview.mp4">Watch the gait comparison</a> ·
+  <a href="https://astondky.github.io/media/projects/passive-exoskeleton/gait-dynamics.pdf">Read the report</a>
+</p>
+
+The animation compares deformation-driven model responses and recorded walking measurements. The leg angles are model predictions.
+
+## Overview
 
 This project reproduces the figures and modeled joint responses in Keyan Dong's mechanical system dynamics course report. The data cover 191 strides from ten walking trials before, during and after use of a passive lower-limb exoskeleton.
 
@@ -32,3 +52,7 @@ Name each trial consistently across its three files, for example `pre1.csv`, `pr
 python preprocess.py recordings --output summaries
 python analyze.py --data summaries --output results
 ```
+
+## License
+
+No project-wide license has been specified.
